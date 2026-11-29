@@ -13,9 +13,10 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # アクションは Node.js 24 で動く版（Node.js 20 は GitHub Actions で非推奨）
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
           cache: npm
@@ -26,7 +27,7 @@ jobs:
       # Secrets（Settings → Secrets and variables → Actions）に登録:
       #   FTP_SERVER / FTP_USERNAME / FTP_PASSWORD / FTP_SERVER_DIR
       # 値はロリポップ管理画面「アカウント情報」と、独自ドメインの公開フォルダで確認
-      - uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+      - uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
