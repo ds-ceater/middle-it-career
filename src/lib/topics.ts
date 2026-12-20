@@ -41,6 +41,7 @@ export const TOPICS = [
       '30s-it-career-guide',
       '40s-it-career-guide',
       '50s-it-career-guide',
+      '50s-it-jobs-list',
       'it-career-after-55',
       '50s-it-career-change',
       'post-management-retirement-career',
