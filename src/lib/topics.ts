@@ -53,6 +53,7 @@ export const TOPICS = [
     // 並び順は「40代・50代の求職者数・需要・関心の高さ」の順（GA4 のクリック数を見て見直す）
     articles: [
       '40s-50s-project-manager-career',
+      '40s-50s-product-manager-career',
       '40s-50s-in-house-it-career',
       '40s-50s-software-engineer-career',
       '40s-50s-infrastructure-cloud-career',
@@ -66,6 +67,7 @@ export const TOPICS = [
     ],
     tags: [
       { label: 'PM・PL', slug: '40s-50s-project-manager-career' },
+      { label: 'プロダクト|マネージャー', slug: '40s-50s-product-manager-career' },
       { label: '社内SE・情シス', slug: '40s-50s-in-house-it-career' },
       { label: 'SE・PG', slug: '40s-50s-software-engineer-career' },
       { label: 'インフラ・クラウド', slug: '40s-50s-infrastructure-cloud-career' },
